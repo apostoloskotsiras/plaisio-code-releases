@@ -17,18 +17,18 @@
       "tintColor": "#E2382A",
       "category": "utilities",
       "version": "10.65.0",
-      "versionDate": "2026-12-22T10:00:04Z",
-      "versionDescription": "Γεια με γεια, από την αρχή: διαλέγετε το κινητό του πελάτη με τρία πατήματα (μάρκα, αριθμός, μοντέλο και μνήμη) σε μία σελίδα, ή το γράφετε κάτω. Κάθε πλευρά του απαντιέται με ένα κινητό που δείχνει τη φθορά, και «Όλα σαν καινούρια» πάει κατευθείαν παρακάτω. Ό,τι δεν δουλεύει είναι σε μία σελίδα. Η αξία βγαίνει σε κουπόνι, και η κατσίκα του τρώει την άκρη.",
-      "downloadURL": "https://github.com/apostoloskotsiras/plaisio-code-releases/releases/download/ios-166/PlaisioCode.ipa",
-      "size": 8565863,
+      "versionDate": "2026-12-22T10:01:44Z",
+      "versionDescription": "Find (stockroom) now also reads the white delivery label on a box: when the barcode faces the other way, point at the label and its Plaisio code turns green if it is your product, red if it is not. Fixes: scanning a shelf label with no signal now says so and offers Try again (it did nothing before), and a typed code no longer says \"no product\" when the connection failed. iPhone: the scanner is no longer left with Customer box'\\''s darker picture.",
+      "downloadURL": "https://github.com/apostoloskotsiras/plaisio-code-releases/releases/download/ios-167/PlaisioCode.ipa",
+      "size": 8507046,
       "versions": [
         {
           "version": "10.65.0",
-          "buildVersion": "166",
-          "date": "2026-12-22T10:00:04Z",
-          "localizedDescription": "Γεια με γεια, από την αρχή: διαλέγετε το κινητό του πελάτη με τρία πατήματα (μάρκα, αριθμός, μοντέλο και μνήμη) σε μία σελίδα, ή το γράφετε κάτω. Κάθε πλευρά του απαντιέται με ένα κινητό που δείχνει τη φθορά, και «Όλα σαν καινούρια» πάει κατευθείαν παρακάτω. Ό,τι δεν δουλεύει είναι σε μία σελίδα. Η αξία βγαίνει σε κουπόνι, και η κατσίκα του τρώει την άκρη.",
-          "downloadURL": "https://github.com/apostoloskotsiras/plaisio-code-releases/releases/download/ios-166/PlaisioCode.ipa",
-          "size": 8565863,
+          "buildVersion": "167",
+          "date": "2026-12-22T10:01:44Z",
+          "localizedDescription": "Find (stockroom) now also reads the white delivery label on a box: when the barcode faces the other way, point at the label and its Plaisio code turns green if it is your product, red if it is not. Fixes: scanning a shelf label with no signal now says so and offers Try again (it did nothing before), and a typed code no longer says \"no product\" when the connection failed. iPhone: the scanner is no longer left with Customer box'\\''s darker picture.",
+          "downloadURL": "https://github.com/apostoloskotsiras/plaisio-code-releases/releases/download/ios-167/PlaisioCode.ipa",
+          "size": 8507046,
           "minOSVersion": "26.0"
         }
       ],
